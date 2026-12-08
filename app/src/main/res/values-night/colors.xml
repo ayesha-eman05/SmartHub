@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- NIGHT-MODE colors (same names, used automatically when dark theme is on) -->
+<resources>
+    <color name="colorPrimary">#818CF8</color>
+    <color name="colorPrimaryDark">#1E1B4B</color>
+    <color name="colorOnPrimary">#111827</color>
+    <color name="colorBackground">#111827</color>
+    <color name="colorSurface">#1F2937</color>
+    <color name="colorTextPrimary">#F9FAFB</color>
+    <color name="colorTextSecondary">#9CA3AF</color>
+    <color name="colorError">#F87171</color>
+    <color name="colorIcon">#A5B4FC</color>
+</resources>

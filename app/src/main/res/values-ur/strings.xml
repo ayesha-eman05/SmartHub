@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ALTERNATIVE resources: Urdu translation (used when device language is Urdu) -->
+<resources>
+    <string name="app_name">اسمارٹ ہب</string>
+    <string name="app_tagline">آپ کا ہمہ جہت کیمپس ساتھی</string>
+    <string name="logo_desc">اسمارٹ ہب لوگو</string>
+
+    <string name="login_title">خوش آمدید</string>
+    <string name="login_subtitle">جاری رکھنے کے لیے لاگ ان کریں</string>
+    <string name="hint_email">ای میل</string>
+    <string name="hint_password">پاس ورڈ</string>
+    <string name="btn_login">لاگ ان</string>
+    <string name="btn_register">رجسٹر</string>
+    <string name="btn_demo">ڈیمو اکاؤنٹ استعمال کریں (دبائیں)</string>
+    <string name="demo_hint">ڈیمو: user@example.com / Pass@123</string>
+    <string name="btn_forgot">پاس ورڈ بھول گئے؟</string>
+
+    <string name="register_title">اکاؤنٹ بنائیں</string>
+    <string name="register_subtitle">شروع کرنے کے لیے تفصیلات درج کریں</string>
+    <string name="hint_name">پورا نام</string>
+    <string name="hint_confirm_password">پاس ورڈ کی تصدیق</string>
+    <string name="btn_create_account">اکاؤنٹ بنائیں</string>
+    <string name="btn_back_login">پہلے سے اکاؤنٹ ہے؟ لاگ ان کریں</string>
+
+    <string name="forgot_title">پاس ورڈ بھول گئے</string>
+    <string name="forgot_desc">اپنا رجسٹرڈ ای میل درج کریں، ہم ریکوری لنک بھیجیں گے۔</string>
+    <string name="btn_send_reset">ریکوری لنک بھیجیں</string>
+    <string name="reset_title">پاس ورڈ ری سیٹ</string>
+    <string name="reset_desc">نیا پاس ورڈ بنائیں برائے</string>
+    <string name="hint_new_password">نیا پاس ورڈ</string>
+    <string name="btn_reset">پاس ورڈ ری سیٹ کریں</string>
+    <string name="btn_back_to_login">لاگ ان پر واپس</string>
+
+    <string name="dashboard_title">ڈیش بورڈ</string>
+    <string name="welcome_user">خوش آمدید، %1$s!</string>
+    <string name="label_email">ای میل: %1$s</string>
+    <string name="modules_heading">اہم ماڈیولز</string>
+    <string name="module_courses">کورسز</string>
+    <string name="module_schedule">شیڈول</string>
+    <string name="module_notifications">اطلاعات</string>
+    <string name="module_profile">پروفائل</string>
+    <string name="module_settings">ترتیبات</string>
+    <string name="module_help">مدد</string>
+    <string name="btn_logout">لاگ آؤٹ</string>
+    <string name="btn_cancel">منسوخ</string>
+    <string name="msg_logout_confirm">کیا آپ واقعی لاگ آؤٹ کرنا چاہتے ہیں؟</string>
+
+    <string name="error_name_required">نام درکار ہے</string>
+    <string name="error_email_required">ای میل درکار ہے</string>
+    <string name="error_email_invalid">درست ای میل درج کریں</string>
+    <string name="error_email_exists">یہ ای میل پہلے سے رجسٹرڈ ہے</string>
+    <string name="error_email_not_found">اس ای میل کا کوئی اکاؤنٹ نہیں ملا</string>
+    <string name="error_password_required">پاس ورڈ درکار ہے</string>
+    <string name="error_password_short">پاس ورڈ کم از کم %1$d حروف کا ہونا چاہیے</string>
+    <string name="error_confirm_required">براہ کرم پاس ورڈ کی تصدیق کریں</string>
+    <string name="error_confirm_mismatch">پاس ورڈ مماثل نہیں ہیں</string>
+    <string name="error_invalid_credentials">ای میل یا پاس ورڈ غلط ہے</string>
+    <string name="msg_register_success">اکاؤنٹ بن گیا! براہ کرم لاگ ان کریں۔</string>
+    <string name="msg_recovery_sent">ریکوری لنک %1$s پر بھیج دیا گیا (فرضی)</string>
+    <string name="msg_reset_success">پاس ورڈ کامیابی سے تبدیل ہو گیا</string>
+    <string name="msg_logged_out">آپ لاگ آؤٹ ہو گئے ہیں</string>
+    <string name="msg_module_opened">%1$s ماڈیول (ڈیمو)</string>
+</resources>
