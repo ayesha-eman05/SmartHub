@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Internal data source for the Schedule tab (ArrayAdapter) -->
+    <string-array name="schedule_items">
+        <item>Monday  \u2022  09:00 AM  \u2022  Mobile App Development</item>
+        <item>Tuesday  \u2022  11:00 AM  \u2022  Advanced Database Systems</item>
+        <item>Wednesday  \u2022  10:00 AM  \u2022  Operating Systems</item>
+        <item>Thursday  \u2022  01:00 PM  \u2022  Theory of Automata</item>
+        <item>Friday  \u2022  09:30 AM  \u2022  Programming for AI</item>
+    </string-array>
+</resources>

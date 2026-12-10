@@ -60,4 +60,43 @@
     <string name="msg_reset_success">پاس ورڈ کامیابی سے تبدیل ہو گیا</string>
     <string name="msg_logged_out">آپ لاگ آؤٹ ہو گئے ہیں</string>
     <string name="msg_module_opened">%1$s ماڈیول (ڈیمو)</string>
+
+    <!-- Assignment 3 -->
+    <string name="tab_home">ہوم</string>
+    <string name="tab_courses">کورسز</string>
+    <string name="tab_schedule">شیڈول</string>
+    <string name="drawer_open">نیویگیشن ڈراور کھولیں</string>
+    <string name="drawer_close">نیویگیشن ڈراور بند کریں</string>
+    <string name="nav_more">مزید</string>
+    <string name="menu_help">مدد</string>
+    <string name="menu_about">ہمارے بارے میں</string>
+    <string name="about_title">اسمارٹ ہب کے بارے میں</string>
+    <string name="about_message">اسمارٹ ہب v1.0\nاسائنمنٹ 3: ایڈاپٹرز، SQLite ڈیٹا، آپشنز، کانٹیکسٹ اور پاپ اپ مینو، ٹیبز اور نیویگیشن ڈراور۔</string>
+    <string name="msg_help">ٹپ: کورس کو ایڈٹ یا ڈیلیٹ کرنے کے لیے دیر تک دبائیں، یا تین نقطوں کو دبائیں۔</string>
+    <string name="courses_empty">ابھی کوئی کورس نہیں۔ شامل کرنے کے لیے + دبائیں۔</string>
+    <string name="schedule_heading">ہفتہ وار شیڈول</string>
+    <string name="action_add_course">کورس شامل کریں</string>
+    <string name="dialog_add_title">کورس شامل کریں</string>
+    <string name="dialog_edit_title">کورس ایڈٹ کریں</string>
+    <string name="btn_save">محفوظ کریں</string>
+    <string name="hint_course_name">کورس کا نام</string>
+    <string name="hint_teacher">استاد (اختیاری)</string>
+    <string name="hint_credits">کریڈٹ آورز (1-6)</string>
+    <string name="error_course_name">کورس کا نام درکار ہے</string>
+    <string name="error_credits">1 سے 6 تک کریڈٹ آورز درج کریں</string>
+    <string name="ctx_edit">ایڈٹ</string>
+    <string name="ctx_delete">ڈیلیٹ</string>
+    <string name="popup_more">مزید آپشنز</string>
+    <string name="popup_details">تفصیلات دیکھیں</string>
+    <string name="popup_toggle_done">مکمل / جاری کریں</string>
+    <string name="status_active">جاری</string>
+    <string name="status_done">مکمل</string>
+    <string name="credit_hours_fmt">%1$d کریڈٹ آورز</string>
+    <string name="msg_course_added">کورس شامل ہو گیا</string>
+    <string name="msg_course_updated">کورس اپڈیٹ ہو گیا</string>
+    <string name="msg_course_deleted">کورس ڈیلیٹ ہو گیا</string>
+    <string name="msg_status_changed">اسٹیٹس اپڈیٹ ہو گیا</string>
+    <string name="delete_confirm_title">کورس ڈیلیٹ کریں</string>
+    <string name="delete_confirm_msg">%1$s ڈیلیٹ کریں؟ یہ واپس نہیں ہو سکتا۔</string>
+    <string name="details_message">استاد: %1$s\nکریڈٹ آورز: %2$d\nاسٹیٹس: %3$s</string>
 </resources>

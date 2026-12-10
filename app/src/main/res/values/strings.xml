@@ -65,4 +65,43 @@
     <string name="msg_reset_success">Password changed successfully</string>
     <string name="msg_logged_out">You have been logged out</string>
     <string name="msg_module_opened">%1$s module (demo)</string>
+
+    <!-- Assignment 3 -->
+    <string name="tab_home">Home</string>
+    <string name="tab_courses">Courses</string>
+    <string name="tab_schedule">Schedule</string>
+    <string name="drawer_open">Open navigation drawer</string>
+    <string name="drawer_close">Close navigation drawer</string>
+    <string name="nav_more">More</string>
+    <string name="menu_help">Help</string>
+    <string name="menu_about">About</string>
+    <string name="about_title">About SmartHub</string>
+    <string name="about_message">SmartHub v1.0\nAssignment 3: adapters, SQLite data source, options, context and popup menus, tabs and navigation drawer.</string>
+    <string name="msg_help">Tip: long-press a course to edit or delete it, or tap the three dots for more options.</string>
+    <string name="courses_empty">No courses yet. Tap + to add one.</string>
+    <string name="schedule_heading">Weekly schedule</string>
+    <string name="action_add_course">Add course</string>
+    <string name="dialog_add_title">Add course</string>
+    <string name="dialog_edit_title">Edit course</string>
+    <string name="btn_save">Save</string>
+    <string name="hint_course_name">Course name</string>
+    <string name="hint_teacher">Teacher (optional)</string>
+    <string name="hint_credits">Credit hours (1-6)</string>
+    <string name="error_course_name">Course name is required</string>
+    <string name="error_credits">Enter credit hours from 1 to 6</string>
+    <string name="ctx_edit">Edit</string>
+    <string name="ctx_delete">Delete</string>
+    <string name="popup_more">More options</string>
+    <string name="popup_details">View details</string>
+    <string name="popup_toggle_done">Mark completed / in progress</string>
+    <string name="status_active">In progress</string>
+    <string name="status_done">Completed</string>
+    <string name="credit_hours_fmt">%1$d credit hours</string>
+    <string name="msg_course_added">Course added</string>
+    <string name="msg_course_updated">Course updated</string>
+    <string name="msg_course_deleted">Course deleted</string>
+    <string name="msg_status_changed">Status updated</string>
+    <string name="delete_confirm_title">Delete course</string>
+    <string name="delete_confirm_msg">Delete %1$s? This cannot be undone.</string>
+    <string name="details_message">Teacher: %1$s\nCredit hours: %2$d\nStatus: %3$s</string>
 </resources>

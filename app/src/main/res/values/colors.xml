@@ -10,4 +10,5 @@
     <color name="colorTextSecondary">#6B7280</color>
     <color name="colorError">#DC2626</color>
     <color name="colorIcon">#4F46E5</color>
+    <color name="colorDivider">#E5E7EB</color>
 </resources>
